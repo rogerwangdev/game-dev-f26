@@ -191,7 +191,7 @@ Your sixty-second pitch from the first pitch round on November 9 is an early dra
 
 **Signal Station at G1.** The intended loop is inspect a record, compare facts, test a relay setting, and interpret the response. The hypothesis is that grounded conversation can help players connect discovered facts while preserving deduction. The proposed scope is one station, one bounded puzzle, and one archivist. Procedural stations and free-form world-changing dialogue go on the exclusions list. The first experiment tests whether players can understand the clue relationship with a scripted hint before adding model variation.
 
-**Decision and next commitment.** Approval authorizes the agreed prototype investigation. A Hold identifies what must be clarified or reduced. Record the decision and conditions in Asana. Section 5.1 helps organize the pitch.
+**Decision and next commitment.** Approval authorizes the agreed prototype investigation. A Hold identifies what must be clarified or reduced. At G1 the instructor posts the decision and conditions as a comment on your CourseWorks submission; from G2 on, decisions go in the Asana gate task. Section 5.1 helps organize the pitch.
 
 ### Gate 2: Prototype
 
