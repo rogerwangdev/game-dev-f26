@@ -18,8 +18,9 @@ path; other platforms require instructor permission. This original demonstration
   Runtime model choice and development-assistant choice are independent.
   Do not spend cloud credits during routine code review. Never silently
   substitute a fixture for a live evaluation.
-- Asana owns tasks, dependencies, acceptance criteria, weekly PPP and gate
-  decisions. Link tasks to GitHub PRs and CI. GitHub owns code and releases;
+- From G2 on, Asana owns tasks, dependencies, acceptance criteria, weekly
+  PPP and gate decisions. At G1 the project plan may be a simple document in
+  the repository, and the G1 decision is a CourseWorks comment. Link tasks to GitHub PRs and CI. GitHub owns code and releases;
   no duplicate GitHub Issues/Projects backlog is required.
 - The student always acts as Executive Producer and Creative Director,
   retaining accountability for GDF Owner roles. By course end, agents cover

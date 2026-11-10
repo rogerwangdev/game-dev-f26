@@ -291,7 +291,8 @@ in your configuration. The player agent, episode runner and baseline come in
 Sessions 4 and 5.
 
 Use Asana for tasks, owners, acceptance criteria, dependencies, weekly PPP
-and gate decisions. Link task URLs from PR descriptions and PR/CI URLs from
+and gate decisions from G2 on. At G1 your project plan can be a simple
+document, and the G1 decision arrives as a CourseWorks comment. Link task URLs from PR descriptions and PR/CI URLs from
 tasks. GitHub holds code and releases; CourseWorks holds grades and private
 feedback. A completed task cannot approve a gate or merge a PR.
 
