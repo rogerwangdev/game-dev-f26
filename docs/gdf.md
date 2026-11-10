@@ -462,14 +462,6 @@ Use these questions to examine a decision in your own project or in the fictiona
 
 This reader draws on the instructor's `game-dev-frameworks` collection and the original course reader. The following notes identify the principal sources for the explanations above. Studio materials are historical examples; their labels, counts, timing, and product assumptions should be interpreted in their own contexts.
 
-| Source in the collection | Relevant material | How this reader uses it |
-|---|---|---|
-| `GDF 1/GDF 2_0 Overview.pptx` | Slides 4–9: purpose, four questions, phases/gates; slides 10–21: development sequence; slides 23–27: review responsibilities. | Shared vocabulary, recurring questions, evidence and alignment, and the distinction between prototype evidence and full-production commitment. The course's G4/G5 differ from EA's Alpha/release gates. |
-| `GDF 1/GDF1/Gate%20Checklists%20Detail.pdf` | Deliverable maturity across gates, including approved change requests after Final. | Initial/Update/Final discipline and traceable revisions to accepted baselines. |
-| `Disney GDF/DI Games Global GDF_11Jun2013.pdf` | PDF page 3: phases and six gates; page 8: Alpha Deep Dive. | Distinction between phase activities, review evidence, owners, and decision makers; acknowledgment that Alpha can be a formal studio gate. |
-| `Amber GDF/Amber GDF.pdf` | PDF pages 4 and 7–10: prototype, vertical slice, soft launch, hard launch; page 12: sprint recommendations. | Distinct purposes for experiments and representative slices, explicit validation questions, and a reference working cadence. Course commitments determine the actual rhythm. |
-| `Student-Reader-and-Guide-to-the-GDF.md` and the reader in the original course-materials PDF | Gate playbooks, six-dimension Risk Profile, practical templates, and six-part AAR. | Retains the useful instructional structure and the section numbers cited by the syllabus, while clarifying terminology and replacing generic team/timing assumptions with the current course model. |
-
 The original course-materials PDF is preserved in the instructor's reference library. For current course application, use the [published syllabus](https://courseworks2.columbia.edu/courses/258228/assignments/syllabus), particularly its Final assignment, presentations, playtests, and GDF decisions. The syllabus also describes the course's retained human leadership and role-complete agent team. The local Motivation Atlas supplies optional examples and the eleven motivator groups; it adds no required reading here.
 
 *Signal Station* and every result attributed to its development are fictional. Numerical budgets, timing, and thresholds for your own project should be explicit, justified, and consistent with the syllabus and approved scope.
