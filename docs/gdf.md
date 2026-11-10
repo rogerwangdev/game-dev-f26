@@ -134,7 +134,7 @@ Choose a work cycle that fits the remaining time and the published milestones. T
 
 Protect committed work from casual additions. Put new ideas in the backlog and compare them at the next planning point. When a defect, failed assumption, or access problem makes the commitment unworkable, record the change, its reason, and its effect. Seek instructor approval when it changes a gate commitment. Scope protection should support responsible decisions as evidence changes.
 
-Use **Asana** for coordination: tasks, student Owner and GDF role, acceptance criteria, dependencies, risks, weekly **PPP (Progress / Plans / Problems)**, and gate decisions. Use **GitHub** for code, PRs, CI, and releases. Link the relevant evidence between them. CourseWorks holds submissions, grades, and private feedback according to the syllabus.
+Use **Asana** for coordination from G2 on (your G1 plan can be a simple document): tasks, student Owner and GDF role, acceptance criteria, dependencies, risks, weekly **PPP (Progress / Plans / Problems)**, and gate decisions. Use **GitHub** for code, PRs, CI, and releases. Link the relevant evidence between them. CourseWorks holds submissions, grades, and private feedback according to the syllabus.
 
 A task such as “improve hints” leaves acceptance uncertain. “When the service times out, display the scripted hint, preserve the turn state, and record the fallback in the trace” gives implementation and review a shared target.
 
@@ -185,7 +185,7 @@ Your sixty-second pitch from the first pitch round on November 9 is an early dra
 
 **Work before the review.** Define the intended player, experience, core loop, references, and boundaries. Identify the largest design and technical uncertainties. Decide what the in-game agent contributes and what a scripted baseline will do. Sketch the systems and information boundaries. Estimate time, model latency, and cost, and establish the Initial plan, Risk Register, GDD, and Configuration Document.
 
-**Evidence for the review.** Bring the pitch and recording required by the syllabus, the X, core loop, references and attribution, systems diagram, six-dimension Risk Profile with mitigations, Initial Asana plan, and Initial GDD and Configuration Document. State the AI design hypothesis, scripted baseline, playtest question, and latency/cost budgets. Initial documents should make the proposal inspectable while keeping open questions visible.
+**Evidence for the review.** Bring the pitch and recording required by the syllabus, the X, core loop, references and attribution, systems diagram, six-dimension Risk Profile with mitigations, Initial project plan in any format (it moves to Asana after G1), and Initial GDD and Configuration Document. State the AI design hypothesis, scripted baseline, playtest question, and latency/cost budgets. Initial documents should make the proposal inspectable while keeping open questions visible.
 
 **Roles and handoffs.** The Design Lead proposes the loop and test question. The Tech Lead identifies a feasible implementation and agent boundary. The Art Lead, Narrative and Audio roles identify the minimum presentation needed to communicate the experience. QA proposes failure cases; BI helps define observations and measures. Publishing and Release identifies how players will access the game. The Producer combines these recommendations into a plan. You choose the concept and commitments to put before the instructor.
 
@@ -396,7 +396,7 @@ This matrix summarizes the current course sequence. The published syllabus speci
 |---|---|---|---|---|---|---|
 | Pitch and concept | Creative Director | Concept for approval | Revise as needed | Match locked scope | Match release | Reflect on changes |
 | GDD and Configuration Document, including role coverage | Design Lead / Tech Lead | Initial | Update | Update | Final | Archive |
-| Project Plan in Asana | Producer | Initial | Update | Final baseline | Record changes | Archive |
+| Project Plan (in Asana from G2) | Producer | Initial | Update | Final baseline | Record changes | Archive |
 | Risk Register | Producer | Initial | Update | Update | Update | Archive |
 | Tasks and weekly PPP | Producer | Maintain | Maintain | Maintain | Maintain | Archive history |
 | Playtest Log | Design Lead / QA / BI | Test question | Initial | Same log at combined review | Update | Final |
