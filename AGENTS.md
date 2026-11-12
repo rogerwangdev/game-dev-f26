@@ -18,8 +18,9 @@ path; other platforms require instructor permission. This original demonstration
   Runtime model choice and development-assistant choice are independent.
   Do not spend cloud credits during routine code review. Never silently
   substitute a fixture for a live evaluation.
-- Asana owns tasks, dependencies, acceptance criteria, weekly PPP and gate
-  decisions. Link tasks to GitHub PRs and CI. GitHub owns code and releases;
+- From G2 on, Asana owns tasks, dependencies, acceptance criteria, weekly
+  PPP and gate decisions. At G1 the project plan may be a simple document in
+  the repository, and the G1 decision is a CourseWorks comment. Link tasks to GitHub PRs and CI. GitHub owns code and releases;
   no duplicate GitHub Issues/Projects backlog is required.
 - The student always acts as Executive Producer and Creative Director,
   retaining accountability for GDF Owner roles. By course end, agents cover
@@ -35,6 +36,9 @@ path; other platforms require instructor permission. This original demonstration
   `docs/rule-source-map.md`, failing test first, then the engine. Hand the
   summary to the independent reviewer (`.claude/agents/rules-reviewer.md`);
   never review or approve your own change.
+- Never commit video files, under any name. Recordings go to unlisted YouTube
+  or Google Drive and are linked from the README or PR description; the
+  boundary check rejects a PR whose final files include a video.
 - Never put secrets or personal playtester data in code, prompts, task text,
   recordings or reports. Model settings and artifact references belong in
   `agent-config.json`; runtime model identifiers belong in evaluation reports.
