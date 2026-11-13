@@ -13,8 +13,14 @@ The V4 pitch deck and recording are complete. No game implementation exists. Thi
 | --- | --- |
 | G1 post | November 15, 2026, 11:59 p.m., according to the assignment. Review in class November 16. |
 | G1 peer replies | November 19, 2026, 11:59 p.m., according to the assignment. |
-| G2 / G3 | Dates to be confirmed against the current course requirements. |
-| G4 / final delivery | Exact deadline not confirmed. The provisional planning window is December 18–23, 2026; this is not an official gate date. |
+| Working-session checkpoint | November 23: demonstrate a deployed model call, isolated session state, and a forced-timeout fallback, in class or by recording. |
+| G2 Prototype / G3 Production | Combined review November 30; first-playable recording due Saturday November 28. G2 reviews the core loop and its agent; G3 locks scope. |
+| Alpha / Beta | December 2 / December 4. |
+| G4 Final / Pre-Launch | Review December 7; Gold build recording due Saturday December 5. |
+| G5 Retrospective / Closure | December 14: final game, AAR, and Playtest Log. |
+| Finals presentations | Assigned slot December 17–23, date and time TBD: retrospective, recorded walkthrough, and live presentation. |
+
+These dates come from the supplied syllabus. Unless a separate time is stated, work is due at the start of the listed session; the syllabus gives the recording dates above without a specific time. Confirm assignment-specific instructions in CourseWorks.
 
 Weekly availability and task estimates are still to be determined. The milestones below are ordered by dependency until dates can be confirmed. This document is the initial G1 plan. After G1, the plan moves to Asana for G2 onward; task owners, acceptance criteria, dependencies, and the full Risk Register will be developed there. GitHub will continue to hold code and linked evidence.
 
@@ -31,6 +37,13 @@ Weekly availability and task estimates are still to be determined. The milestone
 | M4 — Hospital first playable and playtest | After M2/M3: integrate atmosphere, chosen threat scope, and UI; observe an external player and compare contextual help with the scripted baseline. | Playable hospital milestone, observation log, defects, hypothesis findings, updated GDD/configuration. Exact test protocol and thresholds require approval. |
 
 Research and asset exploration may proceed alongside design, but implementation should follow approved evidence and state rules. The hospital is the first production milestone, not a settled decision about chapter order.
+
+### G2/G3 delivery checkpoints
+
+- **November 23:** Demonstrate a deployed model call, isolated session state, and a forced-timeout fallback. This is a technical checkpoint, not a claim that the full hospital scenario is already complete.
+- **November 28:** Submit the 3–5 minute first-playable recording. Prepare the hospital slice in time to show the actual core loop and agent, and arrange an external playtest early enough to document it.
+- **November 30:** Bring the first playable and Initial Playtest Log, including at least one observed external player using the core loop. Submit the scope-lock plan with exclusions, updated Risk Register, and updated GDD and Configuration Document. Prepare three assigned Braintrust responses before class. G3's scope-lock decision will determine what fits the remaining production week.
+- **Working agent roles:** G2/G3 should show the roles that are working and identify coverage gaps; planned roles alone are not implementation evidence.
 
 ## 3. Plan for all three locations
 
@@ -51,6 +64,8 @@ The candidate story order is crematorium → hospital → transfer center. Wheth
 3. Connect the locations once the progression design is approved. Test continuity of evidence, checkpoints, insider knowledge, and story revelations across transitions.
 4. Play through the complete experience and revise the pacing and ending using observations. At scope lock, assess whether all three locations fit the remaining time. Extra rooms, voice, and extra enemy types are the first cuts from the pitch; any reduction of the three-location structure requires a Creative Director decision.
 5. Prepare the runnable delivery, setup/play/test instructions, asset credits, executable agent artifact, evaluation evidence, and updated documents. Confirm course deadlines before scheduling release work.
+
+Between G2/G3 and G4, test a revised encounter with an external player and connect a finding to a change. Complete the external release playtest after Alpha and before the December 5 Gold recording, triage findings, and verify fixes. Use at least two distinct external players across G2–G4. By G4, provide the Gold build, evaluation harness, Final GDD and Configuration Document, updated Playtest Log, and evidence of full development-role coverage. The scope and content of the Gold build will depend on the G3 decision.
 
 ## 5. Initial six-dimension risk profile
 
@@ -79,7 +94,7 @@ If the loop is unclear, revise evidence and feedback and retest. If the insider 
 
 ## 8. Outstanding decisions and submission links
 
-Before implementation, choose an engine and platform; define the hospital objective, enemy scope, checkpoint behavior, evidence chain, and insider knowledge; and select a model, configuration, and spending limits. Before scheduling: confirm G2/G3/G4 dates and weekly availability. Before submission: supply accessible recording and deck links, and publish the reviewed documents to the project fork.
+Before implementation, choose an engine and platform; define the hospital objective, enemy scope, checkpoint behavior, evidence chain, and insider knowledge; and select a model, configuration, and spending limits. Confirm weekly availability and assignment-specific submission times. Before submission, supply accessible recording and deck links.
 
 - Recording: complete; URL not yet supplied in these documents.
 - Deck: approved V4; accessible submission URL pending.
